@@ -1,28 +1,29 @@
 {
- "homepage": "https://dosik67.github.io/REPO_NAME",
-
-  "name": "movie-catalog",
+  "name": "movie_catalog_react",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://dosik67.github.io/rev-cinema",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "start": "vite"
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
+    "framer-motion": "^10.16.4",
+    "idb": "^7.1.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.14.1",
-    "idb": "^7.1.1",
-    "react-window": "^1.8.8",
-    "framer-motion": "^10.12.16"
+    "react-router-dom": "^6.11.2",
+    "react-window": "^1.8.11"
   },
   "devDependencies": {
-    "vite": "^5.3.0",
-    "tailwindcss": "^3.4.0",
-    "postcss": "^8.4.24",
-    "autoprefixer": "^10.4.0",
-    "@vitejs/plugin-react": "^4.2.0"
+    "@vitejs/plugin-react": "^4.0.0",
+    "autoprefixer": "^10.4.14",
+    "gh-pages": "^6.3.0",
+    "postcss": "^8.4.21",
+    "tailwindcss": "^3.3.2",
+    "vite": "^4.3.9"
   }
 }
